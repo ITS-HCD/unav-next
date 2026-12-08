@@ -97,7 +97,7 @@ If your site doesn't offer translation, hide the selector with the `hideTranslat
 
 In order to enable translation services for your custom unav site or app, you'll need to separately load in the Localize.js library, and configure your language translation links to fire off a JavaScript function to set the language.
 
-[Troubleshoot installing Localize.js on your site](https://developers.localizejs.com/docs/library-api)
+If you would like to customize your localize experience check out the [Localize.js API documentation](https://developers.localizejs.com/docs/frontend-api-methods)
 
 ### Reference the library
 
