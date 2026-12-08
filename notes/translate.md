@@ -102,7 +102,7 @@ In order to enable translation services for your custom unav site or app, you'll
 ### Reference the library
 
 ```html
-<script src="https://global.localizecdn.com/localize.js"></script>
+<script src="https://cdn.localizeapi.com/localize.js"></script>
 ```
 Once you have referenced the Localize library, you should configure the initialize function with our default properties and your personal translation key:
 
