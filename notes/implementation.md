@@ -185,6 +185,7 @@ Removed settings, and updated bundle URL
     var _NY = {
       HOST: "static-assets.ny.gov",
       hideSearch: true, // or false if you dont want search in unavheader
+      showLanguageHeader: true, // or false if you don't have a translateKey 
       translateKey: "{{STRING}}" // Provide to load Localize translation platform
     };
     (function (document, bundle, head) {
@@ -214,6 +215,6 @@ Directive | Source | Needed for
 :--- | :--- | :---
 `style-src` | `'unsafe-inline'` | The design tokens the bundle adds as a `<style>` element.
 `connect-src` | `https://alerts-cta.static-assets.ny.gov` | Statewide alerts and CTAs. Also allow `alerts-cta-dev` and `alerts-cta-stage` on non-production environments.
-`script-src`, `connect-src` | `https://global.localizecdn.com` and Localize's API hosts | Only when `translateKey` is set.
+`script-src`, `connect-src` | `https://cdn.localizeapi.com/` and Localize's API hosts | Only when `translateKey` is set.
 
 If the alert and CTA feeds are blocked, the header and footer still render. Visitors just won't see statewide alerts or CTAs.
