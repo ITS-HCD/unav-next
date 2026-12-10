@@ -5,6 +5,8 @@ The UNav is made up of two web components from the [NYS Design System (NYSDS)](h
 - `<nys-unavheader>` — the trust bar ("An official website of New York State"), the NY.gov logo, search, the language selector, and statewide alerts.
 - `<nys-unavfooter>` — the statewide footer and statewide calls-to-action (CTAs).
 
+[Here is a video covering the different options for implementing unav](https://nysemail.sharepoint.com/:v:/t/its.grp.UX-Design-Team/IQAgOCd_PCFFSr2Uzn6TUWSiAf9ejmd2Tg3SsFooEnQKe6c?e=SLlQ5k)
+
 ## Choose how to add the UNav
 
 How you add the UNav depends on your platform:
